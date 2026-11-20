@@ -11,14 +11,14 @@
       address: 'zeroends.aternos.me:47457',
       note: 'Tambahkan alamat lengkap, termasuk :47457, ke daftar server Java-mu.',
       intro: 'Buka Minecraft Java Edition, lalu ikuti langkah berikut.',
-      steps: ['Buka menu Multiplayer.', 'Pilih Add Server atau Tambah Server.', 'Isi nama ZERO ENDS dan alamat zeroends.aternos.me:47457.', 'Simpan, pilih server, lalu klik Join Server.']
+      steps: ['Buka menu Multiplayer.', 'Pilih Add Server atau Tambah Server.', 'Isi nama ZEROENDS dan alamat zeroends.aternos.me:47457.', 'Simpan, pilih server, lalu klik Join Server.']
     },
     bedrock: {
       name: 'Bedrock',
       address: 'zeroends.aternos.me',
       note: 'Isi alamat dan port 19132 di kolom terpisah. Jangan pakai port Java.',
       intro: 'Di Minecraft Bedrock yang mendukung penambahan server, ikuti langkah berikut.',
-      steps: ['Pilih Play / Main, lalu buka tab Servers / Server.', 'Pilih Add Server atau Tambah Server. Ketersediaan menu ini bergantung pada perangkat.', 'Isi nama ZERO ENDS, alamat zeroends.aternos.me, dan port 19132.', 'Simpan dan pilih server untuk bergabung. Jika perangkatmu tidak punya menu Add Server, tanyakan panduan ke admin.']
+      steps: ['Pilih Play / Main, lalu buka tab Servers / Server.', 'Pilih Add Server atau Tambah Server. Ketersediaan menu ini bergantung pada perangkat.', 'Isi nama ZEROENDS, alamat zeroends.aternos.me, dan port 19132.', 'Simpan dan pilih server untuk bergabung. Jika perangkatmu tidak punya menu Add Server, tanyakan panduan ke admin.']
     }
   };
   let activeEdition = 'java';

@@ -1,4 +1,4 @@
-# ZERO ENDS — Season 6
+# ZEROENDS — Season 6
 
 Website komunitas Minecraft dengan gaya neobrutalism. Dibuat menggunakan HTML, CSS, dan JavaScript murni; tanpa framework, build step, atau backend.
 
